@@ -1,0 +1,75 @@
+
+import React from 'react';
+
+export const ACCOUNTS = [
+  { id: 'meezan', name: 'Meezan Bank', color: 'bg-emerald-600', currency: 'PKR' },
+  { id: 'faysal', name: 'Faysal Bank', color: 'bg-red-700', currency: 'PKR' },
+  { id: 'elevate', name: 'Elevate Pay (USD)', color: 'bg-indigo-500', currency: 'USD' },
+  { id: 'easypaisa', name: 'EasyPaisa', color: 'bg-green-500', currency: 'PKR' },
+  { id: 'jazzcash', name: 'JazzCash', color: 'bg-yellow-500', currency: 'PKR' },
+  { id: 'sadapay', name: 'SadaPay', color: 'bg-teal-400', currency: 'PKR' },
+  { id: 'nayapay', name: 'NayaPay', color: 'bg-orange-500', currency: 'PKR' },
+  { id: 'pocket', name: 'Pocket Cash', color: 'bg-slate-500', currency: 'PKR' },
+  { id: 'saving', name: 'Saving (Safe)', color: 'bg-blue-600', currency: 'PKR' },
+];
+
+export const CATEGORIES = {
+  income: [
+    { id: 'business-revenue', name: 'Business Revenue' },
+    { id: 'freelance-revenue', name: 'Freelance Revenue' },
+    { id: 'salary', name: 'Monthly Salary' },
+    { id: 'investment-profit', name: 'Investment Dividend/Profit' },
+    { id: 'rental-income', name: 'Rental Income' },
+    { id: 'bonus-incentive', name: 'Bonus & Incentives' },
+    { id: 'commission', name: 'Commission' },
+    { id: 'gifts-received', name: 'Gifts Received' },
+    { id: 'committee-collection', name: 'Committee Collection' },
+    { id: 'loan-return', name: 'Loan Return' },
+    { id: 'loan-received', name: 'Loan Taken (Inflow)' },
+    { id: 'tax-refund', name: 'Tax Refund' },
+    { id: 'other-income', name: 'Other Inflow' },
+  ],
+  expense: [
+    { id: 'business-ops', name: 'Business Operations' },
+    { id: 'business-inventory', name: 'Business Inventory' },
+    { id: 'marketing-ads', name: 'Marketing & Ads' },
+    { id: 'office-rent', name: 'Office Rent/Expenses' },
+    { id: 'business-tax', name: 'Business Tax/Fees' },
+    { id: 'freelance-tools', name: 'Freelance Tools/Software' },
+    { id: 'freelance-staff', name: 'Freelance Support/Staff' },
+    { id: 'family-home', name: 'Family & Home Support' },
+    { id: 'home-maintenance', name: 'Home Maintenance/Repairs' },
+    { id: 'groceries', name: 'Groceries' },
+    { id: 'utility-bills', name: 'Utility Bills (Elec/Gas/Water)' },
+    { id: 'fuel-car', name: 'Fuel & Car Maintenance' },
+    { id: 'travel-transport', name: 'Travel & Transport' },
+    { id: 'health-medical', name: 'Health & Medical' },
+    { id: 'education', name: 'Education & Fees' },
+    { id: 'entertainment', name: 'Dining & Entertainment' },
+    { id: 'shopping', name: 'Shopping & Lifestyle' },
+    { id: 'personal-care', name: 'Personal Care/Gym' },
+    { id: 'subscriptions', name: 'Apps/Digital Subscriptions' },
+    { id: 'zakat', name: 'Zakat' },
+    { id: 'sadaqa', name: 'Sadaqa' },
+    { id: 'gifts-given', name: 'Gifts Given' },
+    { id: 'salary-payout', name: 'Main Staff Salary' },
+    { id: 'committee-payment', name: 'Committee Installment' },
+    { id: 'loan-given', name: 'Loan Given (Outflow)' },
+    { id: 'loan-repay', name: 'Loan Repayment (Taken)' },
+    { id: 'investment-purchase', name: 'Investment Purchase' },
+    { id: 'other-expense', name: 'Miscellaneous Expense' },
+  ]
+};
+
+export const NAVIGATION = [
+  { id: 'dashboard', label: 'Dashboard', icon: <i className="fas fa-chart-line"></i> },
+  { id: 'transactions', label: 'Master Ledger', icon: <i className="fas fa-list-ul"></i> },
+  { id: 'expense-strategy', label: 'Expense Strategy', icon: <i className="fas fa-chart-pie"></i> },
+  { id: 'business', label: 'Crescent Hub', icon: <i className="fas fa-briefcase"></i> },
+  { id: 'accounts', label: 'Bank Accounts', icon: <i className="fas fa-wallet"></i> },
+  { id: 'investments', label: 'Asset Portfolio', icon: <i className="fas fa-seedling"></i> },
+  { id: 'loans', label: 'Debt & Loans', icon: <i className="fas fa-handshake"></i> },
+  { id: 'zakat', label: 'Zakat Tracker', icon: <i className="fas fa-hand-holding-heart"></i> },
+  { id: 'committee', label: 'Committee', icon: <i className="fas fa-users-cog"></i> },
+  { id: 'ai-insights', label: 'AI Strategy', icon: <i className="fas fa-brain"></i> },
+];
