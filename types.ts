@@ -84,6 +84,7 @@ export interface CommitteeMember {
 export interface CommitteeDisbursement {
   id: string;
   memberId: string;
+  monthIndex: number; // Linked to the timeline index
   amount: number;
   account: string;
   date: string;
